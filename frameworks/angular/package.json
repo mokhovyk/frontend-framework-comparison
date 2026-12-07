@@ -17,14 +17,14 @@
     "dev:router": "ng serve router"
   },
   "dependencies": {
-    "@angular/animations": "^22.3.0",
-    "@angular/common": "^22.3.0",
-    "@angular/compiler": "^22.3.0",
-    "@angular/core": "^22.3.0",
-    "@angular/forms": "^22.3.0",
-    "@angular/platform-browser": "^22.3.0",
-    "@angular/platform-browser-dynamic": "^22.3.0",
-    "@angular/router": "^22.3.0",
+    "@angular/animations": "^22.3.2",
+    "@angular/common": "^22.3.2",
+    "@angular/compiler": "^22.3.2",
+    "@angular/core": "^22.3.2",
+    "@angular/forms": "^22.3.2",
+    "@angular/platform-browser": "^22.3.2",
+    "@angular/platform-browser-dynamic": "^22.3.2",
+    "@angular/router": "^22.3.2",
     "rxjs": "^7.8.0",
     "shared-css": "workspace:*",
     "shared-data": "workspace:*",
@@ -33,7 +33,7 @@
   "devDependencies": {
     "@angular-devkit/build-angular": "^22.3.0",
     "@angular/cli": "^22.3.0",
-    "@angular/compiler-cli": "^22.3.0",
+    "@angular/compiler-cli": "^22.3.2",
     "typescript": "~6.0.0"
   }
 }
